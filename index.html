@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RicoTeknoloji | Dijital Tasarım</title>
+
+<style>
+html[data-theme="dark"]{
+ --bg:#0b0f19;--card:#020617;--text:#ffffff;--muted:#9ca3af;
+ --accent:#38bdf8;--border:#1e293b;
+}
+html[data-theme="light"]{
+ --bg:#ffffff;--card:#f1f5f9;--text:#020617;--muted:#475569;
+ --accent:#2563eb;--border:#cbd5e1;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+body{background:var(--bg);color:var(--text);line-height:1.6;transition:.3s}
+
+/* NAV */
+.nav{
+ position:fixed;top:0;left:0;width:100%;
+ background:var(--card);border-bottom:1px solid var(--border);
+ padding:12px 20px;display:flex;justify-content:space-between;align-items:center;z-index:999;
+}
+
+/* MENU */
+.menu{position:relative}
+.menu-btn{
+ cursor:pointer;
+ padding:6px 12px;
+ border-radius:12px;
+ border:1px solid var(--border);
+ font-size:18px;
+ background:var(--card);
+}
+.menu-box{
+ display:none;
+ position:absolute;
+ right:0;
+ top:40px;
+ background:var(--card);
+ border:1px solid var(--border);
+ border-radius:14px;
+ min-width:180px;
+ overflow:hidden;
+}
+.menu-box a{
+ display:block;
+ padding:14px;
+ text-decoration:none;
+ color:var(--text);
+ font-size:14px;
+}
+.menu-box a:hover{background:var(--accent);color:#fff}
+
+/* HERO */
+header{
+ min-height:70vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:120px 20px 40px;
+}
+header h1{font-size:44px;margin-bottom:12px}
+header span{color:var(--accent)}
+header p{max-width:620px;margin:auto;color:var(--muted);font-size:17px}
+.cta{
+ margin-top:26px;display:inline-block;padding:13px 34px;border-radius:36px;
+ background:var(--accent);color:#fff;text-decoration:none;font-weight:600;
+ transition:.25s;
+}
+.cta:hover{transform:scale(1.05)}
+
+/* SECTIONS */
+section{max-width:1200px;margin:auto;padding:80px 20px}
+h2{text-align:center;margin-bottom:36px;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+.card{
+ background:var(--card);border:1px solid var(--border);border-radius:18px;
+ padding:26px;transition:.25s;
+}
+.card:hover{transform:translateY(-6px)}
+.card p{color:var(--muted)}
+
+/* testimonial */
+.testimonial{
+ max-width:700px;margin:0 auto;text-align:center;
+ font-style:italic;color:var(--muted);
+}
+.testimonial strong{display:block;margin-top:10px;color:var(--text)}
+
+/* BOTTOM CTA */
+.bottom-cta{
+ text-align:center;
+ padding:70px 20px;
+}
+.bottom-cta a{
+ font-size:18px;
+ color:#fff;
+ background:var(--accent);
+ padding:16px 42px;
+ border-radius:40px;
+ text-decoration:none;
+ font-weight:600;
+ transition:.25s;
+}
+.bottom-cta a:hover{transform:scale(1.06)}
+
+/* FOOTER */
+footer{text-align:center;padding:50px 20px;background:var(--card);border-top:1px solid var(--border)}
+.whatsapp{
+ position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;
+ padding:14px 16px;border-radius:50%;font-size:22px;text-decoration:none;z-index:999;
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+ <strong>RicoTeknoloji</strong>
+ <div style="display:flex;gap:10px;align-items:center">
+  <div class="menu">
+   <div class="menu-btn" id="menuBtn">☰</div>
+   <div class="menu-box" id="menuBox">
+    <a href="referanslar.html">Referanslar</a>
+    <a href="fiyatlar.html">Fiyatlar</a>
+    <a href="https://wa.me/905365613022?text=Merhaba%2C+teklif+almak+istiyorum.">Teklif Al</a>
+   </div>
+  </div>
+  <div class="toggle" id="modeToggle">🌙 / ☀️</div>
+ </div>
+</div>
+
+<header>
+ <div>
+  <h1>Rico<span>Teknoloji</span></h1>
+  <p>Küçük ve orta ölçekli işletmeler için sosyal medya tasarım çözümleri.</p>
+  <a class="cta" href="https://wa.me/905365613022?text=Merhaba%2C+sosyal+medya+tasar%C4%B1m%C4%B1+hakk%C4%B1nda+bilgi+almak+istiyorum.">
+   WhatsApp’tan Yaz
+  </a>
+ </div>
+</header>
+
+<section>
+<h2>Hizmetler</h2>
+<div class="grid">
+ <div class="card"><h3>Logo Tasarımı</h3><p>Minimal ve modern.</p></div>
+ <div class="card"><h3>Animasyonlu Logo</h3><p>Sosyal medya için.</p></div>
+ <div class="card"><h3>Reels Tasarımı</h3><p>Etkileşim odaklı.</p></div>
+ <div class="card"><h3>Post Tasarımı</h3><p>Kurumsal ve sade.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Müşteri Yorumu</h2>
+<div class="testimonial">
+ “Reels ve post tasarımları sayesinde sosyal medya etkileşimimiz ciddi şekilde arttı.”
+ <strong>— Ahmet K., Kafe İşletmecisi</strong>
+</div>
+</section>
+
+<!-- BOTTOM CTA -->
+<div class="bottom-cta">
+ <a href="https://wa.me/905365613022?text=Merhaba%2C+teklif+almak+istiyorum.">
+  Teklif almak için tıkla
+ </a>
+</div>
+
+<footer>
+ <p>© 2026 RicoTeknoloji</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/905365613022?text=Merhaba%2C+teklif+almak+istiyorum.">💬</a>
+
+<script>
+/* theme persistence */
+const root=document.documentElement;
+const savedTheme=localStorage.getItem("theme");
+if(savedTheme){root.setAttribute("data-theme",savedTheme);}
+document.getElementById("modeToggle").onclick=()=>{
+ const t=root.getAttribute("data-theme")==="dark"?"light":"dark";
+ root.setAttribute("data-theme",t);
+ localStorage.setItem("theme",t);
+};
+
+/* menu toggle */
+const btn=document.getElementById("menuBtn");
+const box=document.getElementById("menuBox");
+btn.onclick=()=>{
+ box.style.display = box.style.display==="block"?"none":"block";
+};
+document.addEventListener("click",(e)=>{
+ if(!btn.contains(e.target) && !box.contains(e.target)){
+  box.style.display="none";
+ }
+});
+</script>
+
+</body>
+</html>
